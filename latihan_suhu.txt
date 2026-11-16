@@ -1,4 +1,4 @@
-ALGORITMA Konversi Suhu
+ALGORITMA Konversi_Suhu
 
 KAMUS DATA:
     celcius     : real
