@@ -3,23 +3,15 @@ using namespace std;
 
 int main() {
     int n;
+    long long faktorial = 1;
+    cout << n << "! = ";
     cin >> n;
 
-    unsigned long long  hasil = 1;
-
-    if (n == 0) {
-        cout << "0! = 1";
-        return 0;
-    }
-
-    cout << n << "! = ";
     for (int i = n; i >= 1; i--) {
-        hasil *= i;
+        faktorial *= i;
         cout << i;
-        if (i > 1) {
-            cout << " x ";
-        }
+        if (i > 1) cout << "x";
     }
-    cout << " = " << hasil;
+    cout << "=" << faktorial << endl;
     return 0;
 }
